@@ -10,12 +10,6 @@
 ![GitHub forks](https://img.shields.io/github/forks/Yin-Jinlong/bilibili-remove-ad)
 ![GitHub Repo stars](https://img.shields.io/github/stars/Yin-Jinlong/bilibili-remove-ad)
 
-[//]: # (统计)
-
-![Total Lines](https://tokei.rs/b1/github/Yin-Jinlong/bilibili-remove-ad)
-![Source Lines](https://tokei.rs/b1/github/Yin-Jinlong/bilibili-remove-ad?category=code)
-![Files](https://tokei.rs/b1/github/Yin-Jinlong/bilibili-remove-ad?category=files)
-
 [//]: # (活动)
 
 ![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/m/Yin-Jinlong/bilibili-remove-ad)

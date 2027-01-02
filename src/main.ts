@@ -18,8 +18,6 @@ function removeFloorSingleCards() {
 
 function run() {
 
-    document.querySelectorAll('.palette-button-wrap .fixed-card').forEach(rm)
-
     if (config.removeAdBlockTips)
         removeAdBlockTips()
 
@@ -36,6 +34,8 @@ function run() {
         }
 
         function remove() {
+            document.querySelectorAll('.palette-button-wrap .fixed-card').forEach(rm)
+
             let list = container!.querySelectorAll('.bili-feed-card>div:last-child>div:empty,.bili-video-card__stats--left:empty')
             for (let i = 0; i < list.length; i++) {
                 let p = list[i].parentElement
